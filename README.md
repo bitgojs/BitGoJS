@@ -1,3 +1,7 @@
+# Bags Hackathon
+
+CA: 
+
 # BitGo JavaScript SDK
 
 The BitGo Platform and SDK makes it easy to build multi-signature crypto-currency applications today with support for Bitcoin, Ethereum and many other coins.
